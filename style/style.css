@@ -1,0 +1,383 @@
+/* ===== Global Styles ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.6;
+  background-color: #fffafc;
+  color: #333;
+}
+
+/* ===== Header & Navigation ===== */
+header {
+  background-color: #f8e5ec;
+  padding: 20px 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  margin: auto;
+}
+
+nav img{
+  width: 150px;
+  height: 150px;
+  border-radius: 5rem;
+}
+
+nav h2 {
+  font-size: 1.8em;
+  color: #c84b7c;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #c84b7c;
+}
+
+/* ===== Hero Section ===== */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: (#fff1f4);
+}
+
+.hero img{
+  width: 250px;
+  height: 250px;
+  border-radius: 250px;
+}
+
+.hero h2 {
+  font-size: 2.5em;
+  color: #c84b7c;
+}
+
+.hero p {
+  margin: 20px auto;
+  max-width: 600px;
+  font-size: 1.1em;
+}
+
+.hero button {
+  background-color: #c84b7c;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: background 0.3s;
+}
+
+.hero button:hover {
+  background-color: #a73865;
+}
+
+.home{
+  min-height: 150vh;
+  background:url(../images/facewash_vitamin_c_alpha_arbutin.webp), no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.home h2 {
+  font-size: 2.5em;
+  color: lch(79.31% 89.22 137.92);
+}
+
+.home p {
+  margin: 20px auto;
+  max-width: 600px;
+  font-size: 1.1em;
+  color: #ffffff;
+}
+
+.home button {
+  background-color: #c84b7c;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: background 0.3s;
+}
+
+.hero button:hover {
+  background-color: #a73865;
+}
+
+/* === Form Container === */
+.form-container {
+  max-width: 600px;
+  margin: 40px auto;
+  background-color: #ffffff;
+  padding: 40px 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(47, 191, 154, 0.1);
+  border: 1px solid #e5f4f0;
+}
+
+.form-container form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-container label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #0f172a;
+  font-size: 14px;
+}
+
+.form-container input[type="text"],
+.form-container input[type="email"],
+.form-container input[type="number"],
+.form-container input[type="name"],
+.form-container textarea {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 18px;
+  border: 1px solid #e8ccdf;
+  border-radius: 10px;
+  font-size: 15px;
+  background-color: #fff8fc;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-container input:focus,
+.form-container textarea:focus {
+  border-color: #c84b7c;
+  box-shadow: 0 0 0 3px rgba(47, 191, 154, 0.15);
+  outline: none;
+}
+
+/* Button Styling */
+.form-container button {
+  background-color: #d14f85;
+  color: #ffffff;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.15s ease;
+  width: fit-content;
+  align-self: flex-start;
+  box-shadow: 0 6px 18px rgba(47, 191, 154, 0.2);
+}
+
+.form-container button:hover {
+  background-color: #9c5d74;
+  transform: translateY(-2px);
+}
+
+.form-container button:active {
+  transform: translateY(0);
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 600px) {
+  .form-container {
+    padding: 28px 20px;
+    margin: 30px 15px;
+  }
+
+  .form-container button {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+
+/* ===== Footer ===== */
+footer {
+  background-color: #f8e5ec;
+  color: #333;
+  padding: 40px 20px;
+  text-align: center;
+  border-top: 1px solid #e1cbd3;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 30px;
+  margin-bottom: 20px;
+}
+
+.footer-column h3 {
+  color: #c84b7c;
+  margin-bottom: 10px;
+}
+
+.footer-column ul {
+  list-style: none;
+}
+
+.footer-column ul li {
+  margin: 5px 0;
+}
+
+.footer-column a {
+  text-decoration: none;
+  color: #333;
+  transition: color 0.3s;
+}
+
+.footer-column a:hover {
+  color: #c84b7c;
+}
+
+footer p {
+  font-size: 0.9em;
+  color: #555;
+}
+
+
+
+/* products style*/
+/* ===== Products Section ===== */
+.products {
+  padding: 60px 40px;
+  background-color: #fff;
+  text-align: center;
+}
+
+.product-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.product-card {
+  background-color: #fffafc;
+  border: 1px solid #f3d9e0;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.product-card img {
+  width: 80%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.product-card h3 {
+  color: #1a4cb8e0;
+  margin-bottom: 10px;
+  font-size: 1.2em;
+}
+
+.product-card p {
+  font-size: 0.95em;
+  color: #db0f0f;
+  margin-bottom: 10px;
+}
+
+.price {
+  display: inline-block;
+  background-color: #c84b7c;
+  color: rgb(2, 8, 7);
+  padding: 6px 15px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+
+
+/* footer style */
+/* ===== Footer ===== */
+footer {
+  background-color: #0f0106;
+  color: #ebd9d9;
+  padding: 50px 20px;
+  border-top: 1px solid #928ca1;
+}
+
+.footer-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  text-align: left;
+}
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.footer-column h3 {
+  color: #47cab9;
+  margin-bottom: 15px;
+  font-size: 1.1em;
+  font-weight: 600;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  width: 100%;
+}
+
+.footer-column ul li {
+  margin: 6px 0;
+}
+
+.footer-column a {
+  text-decoration: none;
+  color: #ac17b9;
+  transition: color 0.3s;
+}
+
+.footer-column a:hover {
+  color: #2b964f;
+}
+
+footer p {
+  text-align: center;
+  font-size: 0.9em;
+  color: #c23535;
+  margin-top: 30px;
+}

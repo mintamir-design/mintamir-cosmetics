@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Mintamer Cosmetics</title>
+  <meta name="description" content="Contact Mintamer Cosmetics — send us your questions, feedback or partnership inquiries." />
+
+  <!-- Basic modern responsive styling (mint-themed) -->
+  <style>
+    :root{
+      --bg: #f7fbfa;
+      --card: #ffffff;
+      --mint: #2fbf9a;
+      --mint-600: #28a97f;
+      --muted: #6b7280;
+      --radius: 12px;
+      --maxw: 760px;
+      --shadow: 0 8px 30px rgba(14,30,37,0.08);
+      --accent-contrast: #ffffff;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;
+      background: linear-gradient(180deg, var(--bg), #eefaf6);
+      color:#0f172a;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:32px;
+    }
+
+    .container{
+      width:100%;
+      max-width:var(--maxw);
+      background:var(--card);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      padding:28px;
+      display:grid;
+      gap:18px;
+    }
+
+    header{
+      display:flex;
+      gap:16px;
+      align-items:center;
+    }
+    .logo {
+      width:56px;
+      height:56px;
+      border-radius:10px;
+      background:linear-gradient(135deg,var(--mint),var(--mint-600));
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:var(--accent-contrast);
+      font-weight:700;
+      font-size:20px;
+      box-shadow:0 6px 18px rgba(47,191,154,0.18);
+    }
+    h1{margin:0;font-size:20px}
+    p.lead{margin:0;color:var(--muted);font-size:14px}
+
+    form{display:grid;gap:14px}
+    .grid-2{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:14px;
+    }
+    label{
+      display:block;
+      font-size:13px;
+      margin-bottom:6px;
+      color:#0f172a;
+      font-weight:600;
+    }
+    input[type="text"],input[type="email"],input[type="tel"],select,textarea,input[type="file"]{
+      width:100%;
+      padding:12px 14px;
+      border-radius:10px;
+      border:1px solid #e6eef0;
+      outline:none;
+      font-size:14px;
+      background:#fff;
+    }
+    input:focus,textarea:focus,select:focus{
+      box-shadow:0 6px 18px rgba(47,191,154,0.08);
+      border-color:var(--mint-600);
+    }
+    textarea{min-height:140px;resize:vertical}
+    .muted{color:var(--muted);font-size:13px}
+
+    .actions{
+      display:flex;
+      gap:12px;
+      align-items:center;
+      margin-top:6px;
+    }
+    button[type="submit"]{
+      background:var(--mint);
+      color:var(--accent-contrast);
+      padding:12px 18px;
+      border-radius:10px;
+      border:0;
+      font-weight:700;
+      cursor:pointer;
+      box-shadow:0 8px 20px rgba(47,191,154,0.16);
+    }
+    button[disabled]{opacity:0.6;cursor:progress}
+
+    .secondary{
+      background:transparent;
+      border:1px solid #e6eef0;
+      padding:10px 14px;
+      border-radius:10px;
+      cursor:pointer;
+      color:#0f172a;
+    }
+
+    .note {font-size:13px;color:var(--muted)}
+    .status {
+      padding:12px 14px;border-radius:10px;font-weight:600;
+    }
+    .status.success{background:#ecffef;border:1px solid #c6f6d9;color:#0b6b3a}
+    .status.error{background:#fff1f2;border:1px solid #f8c2c9;color:#7a1a1d}
+
+    /* honeypot hide */
+    .hp {position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+
+    /* responsive */
+    @media (max-width:720px){
+      .grid-2{grid-template-columns:1fr}
+      body{padding:20px}
+      .container{padding:20px}
+    }
+  </style>
+</head>
+<body>
+  <main class="container" role="main">
+    <header>
+      <div class="logo" aria-hidden="true">M</div>
+      <div>
+        <h1>Contact Mintamer Cosmetics</h1>
+        <p class="lead">Questions, collaborations, or product feedback — we’d love to hear from you.</p>
+      </div>
+    </header>
+
+    <form id="contactForm" action="https://example.com/contact-submit" method="POST" enctype="multipart/form-data" novalidate>
+      <!-- NOTE: Replace form.action above with your endpoint or service (Formspree, Netlify Forms, etc.) -->
+
+      <!-- Honeypot for basic spam prevention -->
+      <div class="hp" aria-hidden="true">
+        <label for="fax_number">If you are human, leave this field empty</label>
+        <input id="fax_number" name="fax_number" type="text" autocomplete="off" />
+      </div>
+
+      <div class="grid-2" aria-hidden="false">
+        <div>
+          <label for="name">Full name <span aria-hidden="true" style="color:#e11d48">*</span></label>
+          <input id="name" name="name" type="text" required maxlength="80" placeholder="Jane Doe" aria-required="true" />
+        </div>
+
+        <div>
+          <label for="email">Email <span aria-hidden="true" style="color:#e11d48">*</span></label>
+          <input id="email" name="email" type="email" required maxlength="120" placeholder="you@example.com" aria-required="true" />
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div>
+          <label for="phone">Phone (optional)</label>
+          <input id="phone" name="phone" type="tel" placeholder="+1 555 555 5555" pattern="^[0-9+\-\s()]{7,25}$" />
+        </div>
+
+        <div>
+          <label for="subject">Subject</label>
+          <select id="subject" name="subject" aria-describedby="subjectHelp">
+            <option value="">— Select —</option>
+            <option value="support">Product support</option>
+            <option value="partnership">Partnership / PR</option>
+            <option value="feedback">Feedback</option>
+            <option value="other">Other</option>
+          </select>
+          <div id="subjectHelp" class="muted">Choose the best match to help us respond faster.</div>
+        </div>
+      </div>
+
+      <div>
+        <label for="message">Message <span aria-hidden="true" style="color:#e11d48">*</span></label>
+        <textarea id="message" name="message" required maxlength="3000" placeholder="Tell us what's on your mind..." aria-required="true"></textarea>
+      </div>
+
+      <div>
+        <label for="attachment">Attachment (optional)</label>
+        <input id="attachment" name="attachment" type="file" accept=".jpg,.jpeg,.png,.pdf" />
+        <div class="muted">Allowed: JPG, PNG, PDF — max 5MB (server-side limits still apply).</div>
+      </div>
+
+      <div style="display:flex;gap:12px;align-items:center;">
+        <input id="subscribe" name="subscribe" type="checkbox" value="yes" />
+        <label for="subscribe" class="muted">Subscribe to product updates & promos</label>
+      </div>
+
+      <div class="actions" aria-live="polite">
+        <button type="submit" id="sendBtn">Send Message</button>
+        <button type="button" class="secondary" id="resetBtn">Reset</button>
+        <div id="status" style="flex:1"></div>
+      </div>
+
+      <div class="note">By sending you agree to our <a href="/privacy.html">privacy policy</a>. We respect your privacy.</div>
+    </form>
+  </main>
+
+  <!-- Client-side JS: validation + fetch submit (adapt for your backend) -->
+  <script>
+    (function(){
+      const form = document.getElementById('contactForm');
+      const statusBox = document.getElementById('status');
+      const sendBtn = document.getElementById('sendBtn');
+      const resetBtn = document.getElementById('resetBtn');
+      const honeypot = document.getElementById('fax_number');
+
+      // small email regex for client-side check (server-side always required)
+      const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+      function showStatus(message, type){
+        statusBox.className = 'status ' + (type || '');
+        statusBox.textContent = message;
+      }
+
+      function clearStatus(){
+        statusBox.className = '';
+        statusBox.textContent = '';
+      }
+
+      resetBtn.addEventListener('click', () => {
+        form.reset();
+        clearStatus();
+      });
+
+      form.addEventListener('submit', async (ev) => {
+        ev.preventDefault();
+        clearStatus();
+
+        // basic client-side validation
+        const name = form.name.value.trim();
+        const email = form.email.value.trim();
+        const message = form.message.value.trim();
+
+        if(honeypot && honeypot.value){
+          // silent fail for bots
+          return;
+        }
+
+        if(!name){
+          showStatus('Please enter your name.', 'error');
+          form.name.focus();
+          return;
+        }
+        if(!email || !emailRe.test(email)){
+          showStatus('Please enter a valid email address.', 'error');
+          form.email.focus();
+          return;
+        }
+        if(!message || message.length < 6){
+          showStatus('Please enter a message (min 6 characters).', 'error');
+          form.message.focus();
+          return;
+        }
+
+        // prepare data (supports file upload)
+        const formData = new FormData(form);
+
+        // visual feedback
+        sendBtn.disabled = true;
+        sendBtn.textContent = 'Sending...';
+
+        try {
+          // If you have a server endpoint, point form.action to it and uncomment the fetch.
+          // Example: form.action = "https://api.yoursite.com/contact";
+          // The code below will POST the form to that endpoint and expect a JSON { ok: true } response.
+          // If you use a form service (Formspree, Netlify Forms), follow their docs to set the proper action or endpoint.
+
+          const endpoint = form.action || '';
+          if (!endpoint || endpoint === 'https://example.com/contact-submit') {
+            // No real endpoint configured — simulate success for demo
+            await new Promise(res => setTimeout(res, 800));
+            showStatus('Thanks! Your message was sent (demo). We’ll get back to you shortly.', 'success');
+            form.reset();
+          } else {
+            const resp = await fetch(endpoint, {
+              method: 'POST',
+              body: formData,
+            });
+
+            // handle Formspree and custom endpoints (detect JSON)
+            const ct = resp.headers.get('content-type') || '';
+            let result;
+            if (ct.includes('application/json')) result = await resp.json();
+            else result = await resp.text();
+
+            if (resp.ok) {
+              showStatus('Message sent — thanks! We’ll reply within 1-2 business days.', 'success');
+              form.reset();
+            } else {
+              // show server message if available
+              const msg = (result && result.message) ? result.message : 'Server rejected the request.';
+              showStatus('Error: ' + msg, 'error');
+            }
+          }
+        } catch (err) {
+          console.error('Contact submit error', err);
+          showStatus('Network error — please try again later.', 'error');
+        } finally {
+          sendBtn.disabled = false;
+          sendBtn.textContent = 'Send Message';
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
